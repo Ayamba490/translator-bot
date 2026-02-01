@@ -12,8 +12,8 @@ import pandas as pd
 # LOAD CREDENTIALS FROM ENVIRONMENT VARIABLES
 # ============================================================================
 
-TWILIO_ACCOUNT_SID = os.environ.get('TWILIO_ACCOUNT_SID', '')
-TWILIO_AUTH_TOKEN = os.environ.get('TWILIO_AUTH_TOKEN', '')
+TWILIO_ACCOUNT_SID = os.environ.get('AC85ec33bc982f648abd76de02e4e0c925', '')
+TWILIO_AUTH_TOKEN = os.environ.get('2069d2b7edbd70de9b4d82d937fb31ef', '')
 
 if not TWILIO_ACCOUNT_SID or not TWILIO_AUTH_TOKEN:
     print("⚠️  WARNING: Twilio credentials not found in environment variables!")
